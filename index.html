@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polybeats: Polymarket flow and insider alerts</title>
+<meta name="description" content="Polybeats watches Polymarket order flow and flags unusual bets from new wallets, with on-chain funding traces.">
+<style>
+  :root { --bg: #0d0f12; --fg: #e8eaed; --muted: #9aa0a6; --line: #23272e; --accent: #ff5a5f; }
+  @media (prefers-color-scheme: light) { :root { --bg: #fbfbfa; --fg: #16181b; --muted: #5f6368; --line: #e3e5e8; --accent: #d93a3f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 72px 24px 56px; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -0.01em; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
+  h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; letter-spacing: -0.02em; margin: 28px 0 16px; }
+  p.lead { color: var(--muted); font-size: 19px; margin: 0 0 36px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 44px 0 14px; font-weight: 600; }
+  ul { padding: 0; margin: 0; list-style: none; border-top: 1px solid var(--line); }
+  li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  li b { display: block; font-weight: 600; }
+  li span { color: var(--muted); font-size: 15.5px; }
+  a.btn { display: inline-block; margin-top: 8px; padding: 11px 18px; border-radius: 10px; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 15.5px; }
+  a.btn:hover { opacity: .88; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark"><span class="dot"></span>Polybeats</div>
+
+  <h1>Polymarket flow, read from the chain.</h1>
+  <p class="lead">Polybeats watches Polymarket trades in real time and flags unusual bets from newly created wallets, then traces where the money came from before the bet was placed.</p>
+
+  <a class="btn" href="https://t.me/def_polybeats_insider">Follow the alerts on Telegram</a>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><b>Fresh-wallet alerts</b><span>Large and long-shot bets from accounts that are hours or days old, and several new wallets buying the same outcome together.</span></li>
+    <li><b>Funding traces</b><span>Each flagged account's deposits are followed back through bridges such as Relay across EVM chains, Solana and Tron, up to the first established wallet or exchange.</span></li>
+    <li><b>A transparent score</b><span>Every alert lists the points behind it: size, concentration, odds, how fresh the funding wallets are, and links to earlier flagged accounts.</span></li>
+  </ul>
+
+  <h2>Data</h2>
+  <ul>
+    <li><b>Public sources only</b><span>Polymarket's public trade data, public blockchain data and bridge records. No private data is collected.</span></li>
+  </ul>
+
+  <footer>Polybeats is an independent research project and is not affiliated with Polymarket or Relay. Nothing here is financial advice.</footer>
+</main>
+</body>
+</html>
